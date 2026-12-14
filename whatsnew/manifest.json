@@ -1,4 +1,48 @@
 {
   "version": 1,
-  "announcements": []
+  "announcements": [
+    {
+      "id": "2026-12-smartcrop-fix",
+      "start": "2026-12-14T00:00:00+08:00",
+      "end": "2027-02-28T00:00:00+08:00",
+      "audience": {
+        "newUsers": true,
+        "tier": "all"
+      },
+      "title": {
+        "zh-Hant": "鎖屏的字變大、被切掉了？",
+        "zh-Hans": "锁屏的字变大、被切掉了？",
+        "ja": "ロック画面の文字が大きく切れていませんか？",
+        "ko": "잠금 화면 글자가 크게 잘려 보이나요?",
+        "en": "Words on your Lock Screen look zoomed in?"
+      },
+      "body": {
+        "zh-Hant": "到「捷徑」App 打開換桌布的捷徑，把「裁切至主體」關掉就好。",
+        "zh-Hans": "到「快捷指令」App 打开换壁纸的快捷指令，把「裁切至主体」关掉就好。",
+        "ja": "ショートカット App で「被写体を切り取る」をオフにしてください。",
+        "ko": "단축어 앱에서 ‘대상체로 자르기’를 꺼 주세요.",
+        "en": "In Shortcuts, open your wallpaper shortcut and turn off “Crop to Subject”."
+      },
+      "media": {
+        "type": "image",
+        "url": {
+          "zh-Hant": "smartcrop-zh.png",
+          "zh-Hans": "smartcrop-zh.png",
+          "en": "smartcrop-en.png"
+        },
+        "aspect": 1.857
+      },
+      "buttons": [
+        {
+          "label": {
+            "zh-Hant": "知道了",
+            "zh-Hans": "知道了",
+            "ja": "わかった",
+            "ko": "알겠어요",
+            "en": "Got it"
+          }
+        }
+      ]
+    }
+  ]
 }
